@@ -1,0 +1,8 @@
+{
+  "name": "Guia Anti-Golpe WhatsApp",
+  "description": "Um e-book interativo e prático para aprender a se proteger contra golpes, clonagens e fraudes no WhatsApp, Pix e links falsos de Phishing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
